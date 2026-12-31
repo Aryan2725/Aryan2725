@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 158" width="920" height="158" role="img" aria-label="2027 Execution Schedule">
+  <rect x="0.5" y="0.5" width="919" height="157" rx="10" fill="#161311" stroke="#322C27" stroke-width="1.2"/>
+  <text x="32" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#D96B52">2027 EXECUTION SCHEDULE</text>
+  <text x="888" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8E857A">1 / 12 MONTHLY BUILDS IN PROGRESS</text>
+  <rect x="32" y="38" width="18" height="7" rx="1.5" fill="#D96B52"/><rect x="56" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="80" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="104" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="128" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="152" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="176" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="200" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="224" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="248" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="272" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/><rect x="296" y="38" width="18" height="7" rx="1.5" fill="#2D2723"/>
+  <text x="330" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E857A">Jan → Dec 2027</text>
+
+  <g transform="translate(32, 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+    <rect x="0" y="0" width="204" height="76" rx="6" fill="#1E1A17" stroke="#D96B52" stroke-width="1.4"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#D96B52">Q1 · NOW</text>
+    <text x="14" y="41" font-size="13" font-weight="600" fill="#F5F0E8">Production AI Systems</text>
+    <text x="14" y="59" font-size="11" fill="#C8C0B4">Promptfoo · MCP · LangGraph</text>
+  </g>
+  <g transform="translate(249, 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+    <rect x="0" y="0" width="204" height="76" rx="6" fill="#1E1A17" stroke="#322C27" stroke-width="1"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#8E857A">Q2 · APR–JUN</text>
+    <text x="14" y="41" font-size="13" font-weight="600" fill="#F5F0E8">Data &amp; Econ Moat</text>
+    <text x="14" y="59" font-size="11" fill="#C8C0B4">Hybrid RAG · dbt · Causal</text>
+  </g>
+  <g transform="translate(466, 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+    <rect x="0" y="0" width="204" height="76" rx="6" fill="#1E1A17" stroke="#322C27" stroke-width="1"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#8E857A">Q3 · JUL–SEP</text>
+    <text x="14" y="41" font-size="13" font-weight="600" fill="#F5F0E8">Monetize &amp; Harden</text>
+    <text x="14" y="59" font-size="11" fill="#C8C0B4">RLS + Billing · IaC · E2E</text>
+  </g>
+  <g transform="translate(683, 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+    <rect x="0" y="0" width="205" height="76" rx="6" fill="#1E1A17" stroke="#322C27" stroke-width="1"/>
+    <text x="14" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" fill="#8E857A">Q4 · OCT–DEC</text>
+    <text x="14" y="41" font-size="13" font-weight="600" fill="#F5F0E8">Distribution &amp; Voice</text>
+    <text x="14" y="59" font-size="11" fill="#C8C0B4">RevOps · GEO · LiveKit</text>
+  </g>
+</svg>

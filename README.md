@@ -1,82 +1,69 @@
-<div align="center">
-
 <a href="https://portfolio-aryansinghal.vercel.app">
-  <img src="./assets/hero-banner.svg" alt="Aryan Singhal — Technical Operator & AI Systems Architect" width="100%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-v2-light.svg" /><img alt="Aryan Singhal — Technical Operator & Applied AI Product Manager" src="./assets/hero-v2-light.svg" width="100%" /></picture>
 </a>
-
-<br /><br />
-
-<a href="https://portfolio-aryansinghal.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-f59e0b?style=for-the-badge&logo=vercel&logoColor=09090b&labelColor=18181b" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/aryan-singhal-3583b8331/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=18181b" alt="LinkedIn" /></a>
-<a href="https://calendly.com/aryansinghal352/30min"><img src="https://img.shields.io/badge/CALENDLY-BOOK_15_MIN-10b981?style=for-the-badge&logo=googlecalendar&logoColor=09090b&labelColor=18181b" alt="Book a Call" /></a>
-<a href="mailto:aryansinghal352@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-e4e4e7?style=for-the-badge&logo=gmail&logoColor=fafafa&labelColor=18181b" alt="Email" /></a>
-
-</div>
 
 <br />
 
-### Flagship Public Builds
+<p align="left">
+  <a href="https://portfolio-aryansinghal.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/View_Live_Portfolio_%E2%86%97-D96B52?style=flat-square&logoColor=14110F" /><img alt="Live Portfolio" src="https://img.shields.io/badge/View_Live_Portfolio_%E2%86%97-881337?style=flat-square&logoColor=FFFFFF" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/aryan-singhal-3583b8331/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn_%E2%86%97-221D1A?style=flat-square" /><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn_%E2%86%97-F3EFE8?style=flat-square" /></picture></a>&nbsp;
+  <a href="https://calendly.com/aryansinghal352/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Book_15_min_%E2%86%97-221D1A?style=flat-square" /><img alt="Book 15 min" src="https://img.shields.io/badge/Book_15_min_%E2%86%97-F3EFE8?style=flat-square" /></picture></a>&nbsp;
+  <a href="mailto:aryansinghal352@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email_%E2%86%97-221D1A?style=flat-square" /><img alt="Email" src="https://img.shields.io/badge/Email_%E2%86%97-F3EFE8?style=flat-square" /></picture></a>
+</p>
+
+### Selected Builds
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/reconpulse">reconpulse</a></strong> · <sub><code>D2C Fintech</code></sub><br />
-      Forensic 3-way marketplace &amp; quick-commerce payout reconciliation workbench for Indian D2C brands (Amazon, Flipkart, Blinkit, Zepto, Instamart).<br /><br />
-      <sub><code>React 18</code> <code>TypeScript</code> <code>Vite</code> <code>Vitest</code> · <a href="https://aryan2725.github.io/reconpulse/">Live Demo →</a></sub>
+      <a href="https://github.com/Aryan2725/reconpulse"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-reconpulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-01-reconpulse-light.svg" /><img alt="reconpulse" src="./assets/card-01-reconpulse-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://aryan2725.github.io/reconpulse/">Live ↗</a> · <a href="https://github.com/Aryan2725/reconpulse">Code ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/creatorpulse">creatorpulse</a></strong> · <sub><code>Creator SaaS</code></sub><br />
-      Zero-signup 3-in-1 pre-publish &amp; monetization studio for short-form UGC creators (<em>Hook Doctor</em>, <em>ReplyLoop</em>, <em>CreatorDeal</em>).<br /><br />
-      <sub><code>React 18</code> <code>TypeScript</code> <code>Vite 6</code> <code>Recharts</code> · <a href="https://creatorpulse-nu.vercel.app">Live →</a> · <a href="https://creatorpulse-nu.vercel.app/deck.html">Deck →</a></sub>
+      <a href="https://github.com/Aryan2725/creatorpulse"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-creatorpulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-02-creatorpulse-light.svg" /><img alt="creatorpulse" src="./assets/card-02-creatorpulse-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://creatorpulse-nu.vercel.app">Live ↗</a> · <a href="https://creatorpulse-nu.vercel.app/deck.html">Deck ↗</a> · <a href="https://github.com/Aryan2725/creatorpulse">Code ↗</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/JIRA_Genius">JIRA_Genius</a></strong> · <sub><code>AI Product Ops</code></sub><br />
-      AI backlog generator turning raw transcripts into Mini-PRDs, Epics, and Jira-ready tickets — now hardened with a CI <code>llm-eval-bench</code> harness.<br /><br />
-      <sub><code>Next.js</code> <code>Genkit</code> <code>Gemini 2.5</code> <code>Promptfoo</code> · <a href="https://jira-genius-rouge.vercel.app/">Live Demo →</a></sub>
+      <a href="https://github.com/Aryan2725/JIRA_Genius"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-jira-genius-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-03-jira-genius-light.svg" /><img alt="JIRA_Genius" src="./assets/card-03-jira-genius-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://jira-genius-rouge.vercel.app/">Live ↗</a> · <a href="https://github.com/Aryan2725/JIRA_Genius">Code ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/FinPath-Simulator">FinPath-Simulator</a></strong> · <sub><code>Unit Economics</code></sub><br />
-      Interactive SaaS economics simulator computing CAC, LTV, LTV/CAC ratio, and a 24-month cumulative profit curve in real time.<br /><br />
-      <sub><code>Next.js 16</code> <code>React 19</code> <code>Recharts</code> <code>Tailwind v4</code> · <a href="https://fin-path-simulator.vercel.app">Live Demo →</a></sub>
+      <a href="https://github.com/Aryan2725/FinPath-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-04-finpath-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-04-finpath-light.svg" /><img alt="FinPath-Simulator" src="./assets/card-04-finpath-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://fin-path-simulator.vercel.app">Live ↗</a> · <a href="https://github.com/Aryan2725/FinPath-Simulator">Code ↗</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/capitalplus-insights">capitalplus-insights</a></strong> · <sub><code>Founder Finance</code></sub><br />
-      AI financial data extractor &amp; cash dashboard turning unstructured text dumps into structured KPI cards and cashflow charts.<br /><br />
-      <sub><code>Vite</code> <code>React</code> <code>TypeScript</code> <code>shadcn/ui</code> <code>Playwright</code> · <a href="https://capitalplus-insights.vercel.app">Live Demo →</a></sub>
+      <a href="https://github.com/Aryan2725/capitalplus-insights"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-05-capitalplus-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-05-capitalplus-light.svg" /><img alt="capitalplus-insights" src="./assets/card-05-capitalplus-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://capitalplus-insights.vercel.app">Live ↗</a> · <a href="https://github.com/Aryan2725/capitalplus-insights">Code ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Aryan2725/Portfolio-Aryan">Portfolio-Aryan</a></strong> · <sub><code>Systems Portfolio</code></sub><br />
-      Dark editorial operator portfolio featuring live interactive sandboxes for two-bucket procurement netting and customer blocker diagnostics.<br /><br />
-      <sub><code>React 18</code> <code>TypeScript</code> <code>Tailwind</code> <code>Vitest</code> · <a href="https://portfolio-aryansinghal.vercel.app">Live Site →</a></sub>
+      <a href="https://github.com/Aryan2725/Portfolio-Aryan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-06-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-06-portfolio-light.svg" /><img alt="Portfolio-Aryan" src="./assets/card-06-portfolio-light.svg" width="100%" /></picture></a><br />
+      <sub><a href="https://portfolio-aryansinghal.vercel.app">Live ↗</a> · <a href="https://github.com/Aryan2725/Portfolio-Aryan">Code ↗</a></sub>
     </td>
   </tr>
 </table>
 
-<br />
+<sub>Additional utility: <a href="https://github.com/Aryan2725/Product_Prioritization_AI_Tool"><strong>Product_Prioritization_AI_Tool</strong></a> — RICE scoring workbench with interactive sliders &amp; mini-PRD drafts.</sub>
 
-<img src="./assets/build-arc-2027.svg" alt="2027 Execution Arc — 12 New Skills in 4 Quarters" width="100%" />
+<br /><br />
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/roadmap-v2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/roadmap-v2-light.svg" /><img alt="2027 Execution Schedule — 12 Monthly Builds" src="./assets/roadmap-v2-light.svg" width="100%" /></picture>
 
 <br />
 
 ### Operating Stack
 
-| Domain | Tools & Capabilities |
+| Domain | Capabilities |
 | :--- | :--- |
-| **Product & Economics** | `CAC / LTV` · `CM1 & CM2` · `BOM Explosion` · `Two-Bucket Netting` · `PRDs` · `ISO 9001:2015 Lead Auditor` |
-| **Engineering & Data** | `Python 3.14` · `FastAPI` · `TypeScript` · `React / Next.js` · `SQL (Postgres / SQLite / MySQL)` · `Looker / Power BI` |
-| **AI & Evaluation** | `Gemini / Claude / OpenAI` · `Firebase Genkit` · `Promptfoo Evals` · `n8n` · `Make.com` · `Apps Script` |
-
-<br />
-
-<img src="./assets/snapshot-card.svg" alt="Public Engineering Signal — Aryan2725" width="100%" />
+| **Product & Economics** | CAC / LTV · CM1 & CM2 · BOM Explosion · Two-Bucket Netting · PRDs · ISO 9001:2015 Lead Auditor |
+| **Engineering & Data** | Python · FastAPI · TypeScript · React / Next.js · SQL (Postgres, SQLite, MySQL) · Looker Studio · Power BI |
+| **AI & Evaluation** | Gemini / Claude / OpenAI · Firebase Genkit · Promptfoo Evals · n8n · Make.com · Apps Script |
 
 <br />
 
 <div align="center">
-  <sub>Open to <strong>Founder's Office · BizOps · Applied AI PM · GTM / Analytics Ops</strong> (Series A–C, India &amp; global visa-sponsored) &amp; selective consulting sprints.</sub><br />
-  <sub><a href="https://portfolio-aryansinghal.vercel.app">portfolio-aryansinghal.vercel.app</a> · <a href="mailto:aryansinghal352@gmail.com">aryansinghal352@gmail.com</a></sub>
+  <sub>Founder's Office · BizOps · Applied AI PM · <a href="https://portfolio-aryansinghal.vercel.app">portfolio-aryansinghal.vercel.app</a> · <a href="mailto:aryansinghal352@gmail.com">aryansinghal352@gmail.com</a></sub>
 </div>
