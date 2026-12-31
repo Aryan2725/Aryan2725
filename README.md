@@ -72,11 +72,7 @@
 
 <br />
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aryan2725&show_icons=true&hide_border=true&bg_color=0c0c0f&title_color=f59e0b&icon_color=f59e0b&text_color=d4d4d8&rank_icon=github" height="150" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan2725&layout=compact&hide_border=true&bg_color=0c0c0f&title_color=f59e0b&text_color=d4d4d8&langs_count=6" height="150" alt="Top Languages" />
-</div>
+<img src="./assets/snapshot-card.svg" alt="Public Engineering Signal — Aryan2725" width="100%" />
 
 <br />
 
